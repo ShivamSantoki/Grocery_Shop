@@ -1,0 +1,72 @@
+/* Order Page Styling */
+.order-container {
+    font-family: 'Arial', sans-serif;
+    padding: 40px 20px;
+    text-align: center;
+  }
+  
+  .order-title {
+    font-size: 36px;
+    color: #2a5298;
+    margin-bottom: 30px;
+  }
+  
+  .order-summary {
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 20px;
+    background: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  .order-list {
+    list-style-type: none;
+    padding: 0;
+  }
+  
+  .order-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    font-size: 18px;
+    border-bottom: 1px solid #ddd;
+  }
+  
+  .order-total {
+    margin-top: 20px;
+    font-size: 20px;
+    font-weight: bold;
+  }
+  
+  .order-btn {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    font-size: 18px;
+    color: #fff;
+    background: #2a5298;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 20px;
+  }
+  
+  .order-btn:hover {
+    background: #1e3d63;
+  }
+  
+  .empty-cart {
+    font-size: 20px;
+    color: #555;
+    margin-top: 20px;
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 600px) {
+    .order-summary {
+      max-width: 90%;
+    }
+  }
+  
